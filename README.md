@@ -198,7 +198,7 @@ GND  -----| GND           |
 
 ---
 
-## Expected Output
+##  Output
 
 ### Bright Condition
 
